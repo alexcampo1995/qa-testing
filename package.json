@@ -1,0 +1,26 @@
+{
+  "name": "qa-testing",
+  "version": "1.0.0",
+  "description": "Reusable agent-driven QA testing scaffold for Playwright-based app checks.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "postinstall": "npx playwright install chromium",
+    "preflight": "node scripts/preflight-check.js",
+    "login:smoke": "node scripts/login-smoke.js",
+    "discover": "node scripts/app-discovery.js"
+  },
+  "keywords": [
+    "qa",
+    "playwright",
+    "automation",
+    "testing",
+    "agent"
+  ],
+  "author": "contributors",
+  "license": "ISC",
+  "dependencies": {
+    "playwright": "^1.58.2"
+  }
+}
